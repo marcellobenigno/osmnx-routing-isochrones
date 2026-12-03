@@ -184,8 +184,7 @@ TEXTS = {
              "Python is running; the second must print the versions without errors."),
             ("Install the plugin",
              "<b>Plugins → Manage and Install Plugins</b>, search for <b>OSMnx Routing &amp; "
-             "Isochrones</b>. While it is experimental, tick <i>Show also experimental "
-             "plugins</i> in Settings. You can also use <i>Install from ZIP</i> with a file "
+             "Isochrones</b>. You can also use <i>Install from ZIP</i> with a file "
              "from the <a href='" + REPO + "/releases'>releases</a>. Then check that "
              "<b>OSMnx Routing &amp; Isochrones</b> appears in the Processing Toolbox."),
         ],
@@ -645,8 +644,7 @@ TEXTS = {
              "Python está em uso; a segunda deve imprimir as versões, sem erros."),
             ("Instale o plugin",
              "<b>Complementos → Gerenciar e instalar complementos</b>, procure por <b>OSMnx "
-             "Routing &amp; Isochrones</b>. Enquanto for experimental, marque <i>Mostrar "
-             "também os complementos experimentais</i> nas Configurações. Também dá para usar "
+             "Routing &amp; Isochrones</b>. Também dá para usar "
              "<i>Instalar a partir do ZIP</i> com um arquivo das <a href='" + REPO +
              "/releases'>releases</a>. Depois confira se <b>OSMnx Routing &amp; "
              "Isochrones</b> aparece na Caixa de Ferramentas de Processamento."),
@@ -1112,8 +1110,7 @@ TEXTS = {
              "qué Python se usa; la segunda debe imprimir las versiones sin errores."),
             ("Instala el complemento",
              "<b>Complementos → Administrar e instalar complementos</b>, busca <b>OSMnx "
-             "Routing &amp; Isochrones</b>. Mientras sea experimental, marca <i>Mostrar también "
-             "complementos experimentales</i> en Configuración. También puedes usar "
+             "Routing &amp; Isochrones</b>. También puedes usar "
              "<i>Instalar a partir de ZIP</i> con un archivo de las <a href='" + REPO +
              "/releases'>releases</a>. Luego comprueba que <b>OSMnx Routing &amp; "
              "Isochrones</b> aparezca en la Caja de herramientas de Procesos."),

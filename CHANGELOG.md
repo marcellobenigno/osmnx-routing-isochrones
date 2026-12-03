@@ -17,6 +17,11 @@ Unreleased
 
 -->
 
+## 0.1.2 - 2026-12-03
+
+- The plugin is no longer experimental (`experimental=False`); the README and the
+  documentation no longer ask to show experimental plugins.
+
 ## 0.1.1 - 2026-10-25
 
 - No `try/except/pass` blocks (flagged by the plugins.qgis.org security scan); same behaviour.

@@ -41,8 +41,7 @@ without `--no-deps`. While a library is missing the plugin shows a warning at st
 (with a *How to install* button) and its algorithms stay disabled, except the inspection.
 
 **2. Install the plugin**: *Plugins → Manage and Install Plugins*, search for
-**OSMnx Routing & Isochrones** (tick *Show also experimental plugins* while it is
-experimental), or *Install from ZIP* with a file from the
+**OSMnx Routing & Isochrones**, or *Install from ZIP* with a file from the
 [releases](https://github.com/marcellobenigno/osmnx-routing-isochrones/releases).
 
 ## Quick start
